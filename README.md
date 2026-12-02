@@ -59,7 +59,7 @@ Cybersecurity Enthusiast • Java Developer • Full Stack Developer
 | ⚖️ **Outlawed (CLAT Platform)** | Flutter, Firebase, Dart |
 | 🏥 **ArogyaMitra AI** | FastAPI, React, PostgreSQL, Groq AI, Spoonacular API |
 | 🌾 **Ekta Krishi Kendra** | React, Node.js, MySQL, REST API |
-| 🤖 **AI Resume Analyzer** | Python, Streamlit, LangChain, LLM |
+| 🤖 **Nexora AI** | Next.js, REST API ,MongoDB, LLM, Mistral AI, Pinecone VectorDB |
 | 🌐 **Portfolio Website** | HTML, CSS, JavaScript |
 | 💻 **Java DSA Solutions** | Java, Data Structures & Algorithms |
 ---
